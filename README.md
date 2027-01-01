@@ -23,7 +23,9 @@ Trong Settings → Pages, chọn nguồn GitHub Actions. Workflow triển khai k
 ## Dữ liệu và quản trị
 
 - Tệp khóa quản trị được giữ trên máy, không đưa vào repository.
-- Khóa gửi kèm chưa được xác nhận đăng nhập thành công với bản HTML này. Cần dùng tệp khóa tương ứng với bản HTML đã xuất.
-- Giữ cấu hình kho mã và video gốc tại `NguyenHuuNhan2009/Toanhoc`; chuyển nơi lưu trang web không tự sao chép dữ liệu học sinh hoặc video.
+- Khóa gốc đã được ghép lại đúng với khóa công khai trong web và đã kiểm tra đăng nhập quản trị, mở đủ 11 phần dữ liệu đề.
+- Danh sách mã đã mã hóa nằm tại `vsat-codes/registry.txt` trên nhánh `main` của repository này. Giữ nguyên bản mã, danh sách học sinh và mã đã hủy khi chuyển sang kho mới.
+- Khi cấp hoặc hủy mã, dùng hướng dẫn đồng bộ thủ công trong web để lưu bản đã ký lên GitHub. Tệp mở quản trị chỉ mở trang web.
+- Video giữ nguồn gốc tại `NguyenHuuNhan2009/Toanhoc`.
 - Bài làm và lịch sử lưu theo trình duyệt và địa chỉ website, không tự chuyển từ địa chỉ cũ.
 - Giữ thông tin tác giả, nguồn đề và giấy phép trong ứng dụng.
