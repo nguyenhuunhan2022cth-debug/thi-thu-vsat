@@ -1,0 +1,11 @@
+# Keep owner keys and personal rosters on your own computer.
+Khoa-admin-*.json
+**/Khoa-admin-*.json
+.env
+.env.*
+*.pem
+*.key
+*.vsat
+node_modules/
+.DS_Store
+Thumbs.db

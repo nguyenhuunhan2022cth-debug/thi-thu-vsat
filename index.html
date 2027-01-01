@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7f0">
+  <meta name="description" content="Không gian luyện đề V-SAT và khám phá Toán học qua các mô phỏng tương tác của Nguyễn Hữu Nhân.">
+  <title>Luyện tập & khám phá · Nguyễn Hữu Nhân</title>
+  <style>
+    :root{--paper:#f8f7f0;--ink:#193b38;--teal:#136f63;--teal-dark:#0c5149;--muted:#64736e;--line:#dce3d8;--mint:#e3ede2;--yellow:#e7be5d;--white:#fffefa}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:24px}
+    body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none}
+    a:focus-visible{outline:3px solid var(--teal);outline-offset:5px;border-radius:4px}
+    svg{display:block;max-width:100%;height:auto}
+    .wrap{width:min(1180px,calc(100% - 64px));margin-inline:auto}
+    .skip{position:absolute;top:10px;left:10px;transform:translateY(-160%);padding:10px 18px;z-index:10;background:var(--ink);color:white}
+    .skip:focus{transform:translateY(0)}
+    .site-header{height:100px;display:flex;align-items:center;justify-content:space-between;gap:24px;border-bottom:1px solid var(--line)}
+    .brand{display:flex;align-items:center;gap:12px;font-size:15px;font-weight:750;letter-spacing:-.03em}
+    .brand-icon{display:grid;place-items:center;width:37px;height:39px;background:var(--teal);color:var(--paper);border-radius:10px 10px 10px 2px;font:700 25px Georgia,serif}
+    .nav-links{display:flex;align-items:center;gap:30px;font-size:13px;font-weight:600}
+    .nav-links a{transition:color .18s}
+    .nav-links a:hover{color:var(--teal)}
+    .nav-links .nav-start{padding:10px 16px;border:1px solid #a7b9ac;border-radius:7px}
+    .hero{padding-block:75px 70px;display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center}
+    .eyebrow{display:flex;align-items:center;gap:10px;margin:0 0 25px;color:var(--teal);font-size:10px;font-weight:750;letter-spacing:.19em;text-transform:uppercase}
+    .eyebrow::before{content:"";width:23px;height:1px;background:currentColor}
+    h1{font-size:clamp(43px,4.85vw,64px);font-weight:650;letter-spacing:-.065em;line-height:1.13;margin:0 0 25px}
+    h1 em{font-family:Georgia,"Times New Roman",serif;font-weight:400;letter-spacing:-.045em;color:var(--teal)}
+    .hero-copy{max-width:445px;margin:0;color:var(--muted);font-size:15px;line-height:1.85}
+    .hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:18px;margin-top:30px}
+    .button{display:inline-flex;justify-content:center;align-items:center;gap:21px;min-height:49px;padding:12px 20px;border-radius:7px;font-size:13px;font-weight:650;transition:background .18s,transform .18s}
+    .button.primary{background:var(--teal);color:white;box-shadow:0 4px 0 #0f554d}
+    .button.primary:hover{background:var(--teal-dark);transform:translateY(-1px)}
+    .button.secondary{padding-inline:0;gap:11px;color:var(--teal)}
+    .button.secondary:hover{text-decoration:underline;text-underline-offset:5px}
+    .arrow{font-size:18px;font-weight:400;line-height:1}
+    .hero-note{display:flex;align-items:center;gap:9px;margin-top:31px;font-size:10px;letter-spacing:.04em;color:var(--muted)}
+    .note-dot{width:6px;height:6px;background:var(--teal);border-radius:50%}
+    .hero-art{position:relative;isolation:isolate;padding:8px 0 10px 4px}
+    .hero-art::before{content:"";position:absolute;inset:10% 4% 7% 10%;border-radius:50%;background:#e9eee2;z-index:-1}
+    .hero-art svg{width:100%;overflow:visible}
+    .art-caption{display:flex;justify-content:space-between;margin:0 15px 0 40px;color:var(--muted);font:10px/1.5 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.02em}
+    .intro-line{border-block:1px solid var(--line);padding-block:18px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+    .intro-line p{margin:0;color:var(--muted);font-size:12px}
+    .intro-line strong{color:var(--ink);font-weight:650}
+    .small-label{color:var(--teal);font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+    .learning{padding-block:66px 65px}
+    .section-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:28px}
+    h2{font-size:30px;font-weight:600;letter-spacing:-.045em;line-height:1.2;margin:0}
+    .section-heading p{font-size:12px;color:var(--muted);margin:0;max-width:300px}
+    .cards{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+    .learning-card{display:flex;flex-direction:column;min-height:295px;border:1px solid var(--line);border-radius:12px;padding:28px 30px;background:var(--white);transition:transform .2s,border-color .2s}
+    .learning-card:hover{transform:translateY(-4px);border-color:#94b8a9}
+    .learning-card.geometry{background:var(--mint);border-color:#d5e0d1}
+    .card-top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:24px}
+    .card-icon{width:43px;height:43px;display:grid;place-items:center;border:1px solid #d6e1d5;border-radius:10px;background:#f5f8f1}
+    .geometry .card-icon{border-color:#c4d5c0;background:#eef4e8}
+    .card-number{font:11px ui-monospace,SFMono-Regular,Consolas,monospace;color:#7d8b80}
+    .learning-card h3{font-size:25px;font-weight:650;letter-spacing:-.045em;line-height:1.25;margin:0 0 12px}
+    .learning-card p{font-size:13px;line-height:1.8;color:var(--muted);margin:0;max-width:365px}
+    .card-bottom{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:auto;padding-top:27px;font-size:12px;font-weight:650;color:var(--teal)}
+    .card-tag{font-size:9px;font-weight:500;letter-spacing:.05em;color:var(--muted)}
+    .downloads{display:flex;justify-content:space-between;align-items:center;gap:30px;padding:27px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .downloads h2{font-size:16px;font-weight:650;letter-spacing:-.025em;margin-bottom:4px}
+    .downloads p{font-size:11px;color:var(--muted);margin:0}
+    .download-links{display:flex;flex-wrap:wrap;gap:11px 22px;font-size:11px;font-weight:600}
+    .download-links a{display:inline-flex;align-items:center;gap:7px;padding-block:6px}
+    .download-links a:hover{text-decoration:underline;text-underline-offset:4px}
+    .zip{font:8px ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.04em;padding:2px 4px;border:1px solid #c7d3c6;border-radius:3px;color:var(--muted)}
+    .site-footer{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-block:28px 32px;font-size:10px;color:var(--muted)}
+    .site-footer .byline{color:var(--ink)}
+    .footer-links{display:flex;gap:25px}
+    .footer-links a:hover{color:var(--teal);text-decoration:underline;text-underline-offset:4px}
+    @media(min-width:1400px){.hero{padding-block:95px 90px}}
+    @media(max-width:900px){.wrap{width:calc(100% - 40px)}.hero{gap:10px;padding-block:55px}.hero-copy{font-size:14px}.hero-actions{gap:8px}.button{font-size:12px;padding-inline:14px}.art-caption{margin-left:25px;font-size:8px}.learning-card{padding:24px}.downloads{align-items:flex-start}.download-links{max-width:320px;gap:7px 17px}}
+    @media(max-width:680px){.wrap{width:calc(100% - 36px)}.site-header{height:79px}.brand{font-size:13px;gap:9px}.brand-icon{width:31px;height:33px;font-size:22px}.nav-links{gap:15px;font-size:11px}.nav-links .nav-start{display:none}.hero{grid-template-columns:1fr;gap:20px;padding-block:47px 34px}.eyebrow{font-size:9px;margin-bottom:20px}h1{font-size:48px;max-width:450px}.hero-copy{max-width:470px}.hero-actions{gap:18px;margin-top:25px}.hero-note{margin-top:23px}.hero-art{max-width:470px;width:100%;margin:5px auto 0}.art-caption{margin-inline:25px;font-size:9px}.intro-line{align-items:flex-start;gap:12px;padding-block:16px}.intro-line p{font-size:11px;max-width:230px}.intro-line .small-label{font-size:8px;white-space:nowrap}.learning{padding-block:41px}.section-heading{display:block;margin-bottom:22px}h2{font-size:27px}.section-heading p{margin-top:10px;max-width:350px}.cards{grid-template-columns:1fr;gap:16px}.learning-card{min-height:279px;padding:25px}.learning-card h3{font-size:25px}.downloads{display:block;padding-block:23px}.download-links{max-width:none;margin-top:14px;font-size:10px;gap:7px 18px}.site-footer{align-items:flex-start;gap:16px;font-size:9px;padding-block:23px}.footer-links{flex-direction:column;align-items:flex-end;gap:8px}.byline{max-width:220px}}
+    @media(max-width:370px){h1{font-size:42px}.nav-links{gap:10px}.brand{font-size:12px}.hero-actions{gap:12px}.button{font-size:11px}.intro-line .small-label{display:none}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}a,.button,.learning-card{transition:none}}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#noi-dung">Đến nội dung chính</a>
+  <div class="wrap">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Nguyễn Hữu Nhân — trang chủ"><span class="brand-icon" aria-hidden="true">n.</span>Nguyễn Hữu Nhân</a>
+      <nav class="nav-links" aria-label="Điều hướng chính">
+        <a href="luyen-de-vsat/index.html">Luyện đề</a>
+        <a href="mo-phong/index.html">Mô phỏng</a>
+        <a class="nav-start" href="#kham-pha">Góc học tập <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+    <main id="noi-dung">
+      <section class="hero" aria-labelledby="hero-title">
+        <div>
+          <p class="eyebrow">Một không gian cho sự tiến bộ</p>
+          <h1 id="hero-title">Từng bài luyện.<br>Từng bước <em>vững vàng.</em></h1>
+          <p class="hero-copy">Chuẩn bị cho kỳ thi V-SAT và khám phá Toán học bằng những mô hình có thể chạm, xoay và tự mình kiểm chứng.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="luyen-de-vsat/index.html">Luyện đề V-SAT <span class="arrow" aria-hidden="true">↗</span></a>
+            <a class="button secondary" href="mo-phong/index.html">Khám phá mô phỏng <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+          <p class="hero-note"><span class="note-dot" aria-hidden="true"></span>Học từ thực hành. Hiểu qua khám phá.</p>
+        </div>
+        <div class="hero-art">
+          <svg viewBox="0 0 540 425" role="img" aria-labelledby="art-title art-desc" xmlns="http://www.w3.org/2000/svg">
+            <title id="art-title">Từ trang bài tập đến hình học không gian</title>
+            <desc id="art-desc">Minh họa một tờ bài luyện V-SAT bên cạnh hình chóp trong hệ trục tọa độ, cùng các nét vẽ và ký hiệu toán học.</desc>
+            <defs>
+              <pattern id="dot-grid" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#a4b7a5" opacity=".55"/></pattern>
+            </defs>
+            <circle cx="286" cy="210" r="175" fill="url(#dot-grid)"/>
+            <ellipse cx="316" cy="233" rx="184" ry="103" transform="rotate(-31 316 233)" fill="none" stroke="#a9bea8" stroke-width="1" stroke-dasharray="4 7"/>
+            <path d="M139 332H483M190 365L431 225M307 358V63" fill="none" stroke="#b4c5b0" stroke-width="1"/>
+            <path d="m480 328 5 4-5 4M428 224l5-1-1 5M303 67l4-5 4 5" fill="none" stroke="#b4c5b0" stroke-width="1"/>
+            <text x="491" y="337" fill="#859b86" font-family="Georgia,serif" font-size="12" font-style="italic">x</text>
+            <text x="311" y="54" fill="#859b86" font-family="Georgia,serif" font-size="12" font-style="italic">z</text>
+            <g transform="translate(65 60) rotate(-8 91 139)">
+              <rect x="7" y="9" width="190" height="265" rx="10" fill="#bbccba" opacity=".35"/>
+              <rect width="190" height="265" rx="10" fill="#fffefa" stroke="#d4decd"/>
+              <rect x="20" y="23" width="30" height="4" rx="2" fill="#136f63"/>
+              <text x="20" y="57" fill="#193b38" font-family="system-ui,sans-serif" font-size="17" font-weight="700" letter-spacing="-0.5">V-SAT</text>
+              <text x="20" y="75" fill="#7e8b7e" font-family="system-ui,sans-serif" font-size="7.5" letter-spacing="1.2">LUYỆN TẬP MỖI NGÀY</text>
+              <path d="M20 91h150" stroke="#e0e6da"/>
+              <text x="20" y="115" fill="#64736e" font-family="system-ui,sans-serif" font-size="8" font-weight="600">01.</text>
+              <path d="M43 110h123M43 118h88" stroke="#c5d1c0" stroke-width="3" stroke-linecap="round"/>
+              <g fill="none" stroke="#bcccbc" stroke-width="1"><circle cx="47" cy="139" r="5"/><circle cx="82" cy="139" r="5"/><circle cx="117" cy="139" r="5"/><circle cx="152" cy="139" r="5"/></g>
+              <circle cx="82" cy="139" r="3" fill="#136f63"/>
+              <text x="20" y="170" fill="#64736e" font-family="system-ui,sans-serif" font-size="8" font-weight="600">02.</text>
+              <path d="M43 165h123M43 173h104" stroke="#c5d1c0" stroke-width="3" stroke-linecap="round"/>
+              <g fill="none" stroke="#bcccbc" stroke-width="1"><circle cx="47" cy="194" r="5"/><circle cx="82" cy="194" r="5"/><circle cx="117" cy="194" r="5"/><circle cx="152" cy="194" r="5"/></g>
+              <circle cx="117" cy="194" r="3" fill="#136f63"/>
+              <rect x="20" y="224" width="150" height="21" rx="4" fill="#edf2e8"/>
+              <path d="m32 234 3 3 5-6" stroke="#136f63" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M48 234h77" stroke="#b0c6ad" stroke-width="3" stroke-linecap="round"/>
+            </g>
+            <g stroke-linejoin="round">
+              <path d="m264 289 77-156 103 154-95 47Z" fill="#b8d9c5" fill-opacity=".8" stroke="#136f63" stroke-width="1.8"/>
+              <path d="m341 133 8 201 95-47Z" fill="#75b7a1" fill-opacity=".32" stroke="#136f63" stroke-width="1.8"/>
+              <path d="m264 289 101-50 79 48M365 239l-24-106" fill="none" stroke="#599b82" stroke-width="1.3" stroke-dasharray="5 5"/>
+              <path d="m297 223 51-25 51 28-47 25Z" fill="#e7be5d" fill-opacity=".8" stroke="#b18f3b" stroke-width="1"/>
+              <g fill="#136f63" stroke="#f8f7f0" stroke-width="2"><circle cx="341" cy="133" r="4.5"/><circle cx="264" cy="289" r="4.5"/><circle cx="349" cy="334" r="4.5"/><circle cx="444" cy="287" r="4.5"/></g>
+            </g>
+            <g fill="#386b5a" font-family="Georgia,serif" font-size="13" font-style="italic"><text x="338" y="118">S</text><text x="248" y="302">A</text><text x="349" y="355">B</text><text x="454" y="292">C</text></g>
+            <g transform="translate(367 72) rotate(7)"><rect width="104" height="39" rx="7" fill="#fffefa" stroke="#d4decd"/><text x="52" y="25" fill="#386b5a" text-anchor="middle" font-family="Georgia,serif" font-size="17" font-style="italic">V = ⅓Sh</text></g>
+            <circle cx="467" cy="211" r="5" fill="#e7be5d"/>
+            <path d="M290 80v12m-6-6h12M451 356v10m-5-5h10" stroke="#93ac91" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M198 365c31 16 81 21 112 12" fill="none" stroke="#b4c5b0" stroke-width="1"/>
+          </svg>
+          <p class="art-caption"><span>THỰC HÀNH × TRỰC QUAN</span><span>Thêm một góc nhìn mới.</span></p>
+        </div>
+      </section>
+      <div class="intro-line"><p><strong>Chọn cách học của bạn.</strong> Bắt đầu bằng một bài luyện hoặc một mô hình.</p><span class="small-label">Tò mò là điểm bắt đầu ↗</span></div>
+      <section class="learning" id="kham-pha" aria-labelledby="learning-title">
+        <div class="section-heading"><h2 id="learning-title">Hôm nay, mình học gì?</h2><p>Hai lối vào, cùng một hành trình:<br>hiểu sâu hơn và tự tin hơn mỗi ngày.</p></div>
+        <div class="cards">
+          <a class="learning-card" href="luyen-de-vsat/index.html">
+            <div class="card-top"><span class="card-icon" aria-hidden="true"><svg width="23" height="25" viewBox="0 0 23 25" fill="none"><rect x="4" y="3" width="15" height="20" rx="2" stroke="#136f63" stroke-width="1.4"/><rect x="8" y="1" width="7" height="4" rx="1" fill="#f5f8f1" stroke="#136f63" stroke-width="1.4"/><path d="m7 11 1.5 1.5L11 10m2 1h3m-9 6 1.5 1.5L11 16m2 1h3" stroke="#136f63" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="card-number">01 / LUYỆN TẬP</span></div>
+            <h3>Luyện đề V-SAT</h3>
+            <p>Dành thời gian cho từng câu hỏi, làm quen với đề thi và giữ nhịp ôn tập. Đăng nhập để bắt đầu bài luyện của bạn.</p>
+            <div class="card-bottom"><span>Vào phòng luyện đề <span aria-hidden="true">↗</span></span><span class="card-tag">TẬP TRUNG · THỰC HÀNH</span></div>
+          </a>
+          <a class="learning-card geometry" href="mo-phong/index.html">
+            <div class="card-top"><span class="card-icon" aria-hidden="true"><svg width="25" height="25" viewBox="0 0 25 25" fill="none"><path d="m3 18 9-15 10 15-9 5-10-5Z" fill="#d1e4d4" stroke="#136f63" stroke-width="1.3" stroke-linejoin="round"/><path d="m12 3 1 20M3 18l10-5 9 5" stroke="#136f63" stroke-width="1.1" stroke-dasharray="2 2"/></svg></span><span class="card-number">02 / KHÁM PHÁ</span></div>
+            <h3>Toán học trong tầm tay</h3>
+            <p>Đi từ công thức đến hình ảnh qua 7 mô phỏng tương tác. Xoay hình, thay đổi tham số và quan sát điều gì xảy ra.</p>
+            <div class="card-bottom"><span>Khám phá 7 mô phỏng <span aria-hidden="true">↗</span></span><span class="card-tag">TRỰC QUAN · TƯƠNG TÁC</span></div>
+          </a>
+        </div>
+      </section>
+      <section class="downloads" aria-labelledby="downloads-title">
+        <div><h2 id="downloads-title">Mang góc học tập theo bạn</h2><p>Tải các gói dự án về máy để lưu giữ và sử dụng.</p></div>
+        <div class="download-links">
+          <a href="tai-ve/Luyen-de-VSAT.zip" download>Luyện đề V-SAT <span class="zip">ZIP ↓</span></a>
+          <a href="tai-ve/Mo-phong-Toan.zip" download>Mô phỏng Toán <span class="zip">ZIP ↓</span></a>
+          <a href="tai-ve/Dang-nhap-Admin.zip" download>Đăng nhập Admin <span class="zip">ZIP ↓</span></a>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer"><span class="byline">Một dự án học tập của <strong>Nguyễn Hữu Nhân.</strong></span><div class="footer-links"><span>Kiên trì một chút, tiến bộ mỗi ngày.</span><a href="admin-vsat/index.html">Quản trị đề thi <span aria-hidden="true">↗</span></a></div></footer>
+  </div>
+</body>
+</html>
