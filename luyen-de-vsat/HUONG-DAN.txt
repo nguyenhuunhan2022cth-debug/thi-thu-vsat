@@ -1,0 +1,13 @@
+﻿LUYỆN ĐỀ V-SAT — BẢN ĐỂ ĐĂNG WEB
+
+1. Tải cả thư mục luyen-de-vsat lên hosting hoặc GitHub Pages, rồi mở luyen-de-vsat/.
+2. index.html đã nhúng sẵn giao diện, kho đề, công thức, phông chữ và bộ đọc PDF/Word.
+3. Giữ video-stream-sw.js cạnh index.html để hỗ trợ các video được chia thành nhiều phần.
+4. Học sinh vẫn đăng nhập bằng tên và mã đã cấp như trang hiện tại; cần Internet để xác minh mã.
+5. Kho mã và video tiếp tục dùng các địa chỉ trực tuyến đang được cấu hình trong dự án. Video không được nhúng trong HTML.
+6. Bài làm và lịch sử lưu trên từng trình duyệt; đổi địa chỉ trang không tự chuyển dữ liệu cũ.
+7. Có thể mở đề cụ thể bằng index.html?de=07 hoặc kho đề bằng index.html?kho=1.
+
+Tệp Luyen-de-VSAT.html ở thư mục ngoài có cùng nội dung index.html, tiện đổi tên và đăng riêng.
+Nếu dùng video chia phần với tệp này, chép video-stream-sw.js vào cùng thư mục của tệp HTML.
+Các giấy phép thư viện đã được nhúng trong HTML.
