@@ -1,0 +1,9 @@
+﻿ĐĂNG NHẬP QUẢN TRỊ V-SAT
+
+1. Tải nguyên thư mục admin-vsat lên hosting tĩnh rồi mở admin-vsat/index.html.
+2. Trang mở sẵn biểu mẫu quản trị. Chọn tệp khóa JSON quản trị đang dùng rồi bấm Đăng nhập quản trị.
+3. Tệp Dang-nhap-Admin.html ở thư mục ngoài có cùng nội dung, có thể đổi tên và tải lên riêng.
+4. Giữ video-stream-sw.js cạnh HTML khi dùng video chia phần.
+5. Bản HTML này giữ cấu hình kho mã và video hiện tại. Cần Internet khi quản lý mã và xem video.
+6. Bản quản trị một tệp hỗ trợ đồng bộ thủ công. Để tự đồng bộ, dùng Mo-Quan-Tri.cmd và trang quản trị trực tuyến như hiện tại.
+7. Tệp khóa JSON do bạn tự chọn trên máy, không nằm trong gói web. Giữ tệp khóa riêng, không tải lên hosting.
