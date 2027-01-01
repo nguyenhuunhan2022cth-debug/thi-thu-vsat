@@ -1,0 +1,9 @@
+﻿MÔ PHỎNG TOÁN HỌC 3D
+
+1. Tải nguyên thư mục mo-phong lên hosting tĩnh rồi mở mo-phong/index.html. Giữ nguyên tên và cấu trúc thư mục. Không cần Node.js trên hosting.
+2. Sáu tệp Mo-phong-*.html nằm bên ngoài thư mục này là bản một tệp để bạn đăng riêng từng mô hình. JavaScript riêng và biểu tượng đã được nhúng.
+3. Câu 2, 6, 10, 20, cây cầu, rèm kính cần Internet để tải Three.js, KaTeX và Google Fonts (Câu 2 còn dùng Tailwind CDN). Dùng Chrome hoặc Edge hiện đại có WebGL.
+4. Master Geometry gồm index.html cùng assets/, icons/, favicon.svg, manifest.webmanifest và sw.js; tải cả thư mục master-geometry. Bản này phục vụ qua HTTP/HTTPS, không mở bằng file://.
+5. Gói này chứa mô phỏng tương tác và lời giải văn bản. Các khung video, tệp nhạc và bản dựng video không nằm trong gói.
+6. Liên kết Trang chính trên các trang con đưa về danh sách mô phỏng. Nút Trang chính ở danh sách đi về ../index.html trên website của bạn.
+7. Người tạo và nguồn đề được giữ trên từng trang.
